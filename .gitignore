@@ -1,0 +1,4 @@
+node_modules/
+data/flux.db
+data/flux.db-wal
+data/flux.db-shm

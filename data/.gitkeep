@@ -1,0 +1,2 @@
+# This file keeps the data/ folder in git.
+# flux.db is gitignored — it's created automatically at runtime.
